@@ -1,0 +1,10 @@
+date,merchant,amount,category,payment_method
+2026-06-01,Amazon,1250,Shopping,UPI
+2026-06-03,Uber,420,Transport,UPI
+2026-06-05,Restaurant,850,Food,Card
+2026-07-01,Amazon,1800,Shopping,UPI
+2026-07-03,Uber,390,Transport,UPI
+2026-07-05,Restaurant,920,Food,Card
+2026-08-01,Amazon,2400,Shopping,UPI
+2026-08-03,Uber,500,Transport,UPI
+2026-08-05,Restaurant,1100,Food,Card

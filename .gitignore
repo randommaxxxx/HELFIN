@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+app_backup.py
+app_before_skeuomorphic.py
+HELFIN_app_skeuomorphic*.py
+load_theme.py
+helfin.css
+static/
